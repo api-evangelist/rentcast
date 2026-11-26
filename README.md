@@ -87,7 +87,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Rentcast Agentic Access](https://apis.io/agentic-access/rentcast/rentcast-agentic-access/)
+- [RentCast Agentic Access](https://apis.io/agentic-access/rentcast/rentcast-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -100,7 +100,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Rentcast Property Structure](https://apis.io/json-structure/rentcast/rentcast-property-structure/)
+- [RentCast Property Structure](https://apis.io/json-structure/rentcast/rentcast-property-structure/)
 
 #### JSON-LD (1)
 
@@ -118,8 +118,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Rentcast Property Search Example](https://apis.io/examples/rentcast/rentcast-property-search-example/)
-- [Rentcast Rent Estimate Example](https://apis.io/examples/rentcast/rentcast-rent-estimate-example/)
+- [RentCast Property Search Example](https://apis.io/examples/rentcast/rentcast-property-search-example/)
+- [RentCast Rent Estimate Example](https://apis.io/examples/rentcast/rentcast-rent-estimate-example/)
 
 #### Collections (5)
 
@@ -142,26 +142,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Rentcast Authentication](https://apis.io/security/rentcast/rentcast-authentication/)
-- [Rentcast Domain Security](https://apis.io/security/rentcast/rentcast-domain-security/)
+- [RentCast Authentication](https://apis.io/security/rentcast/rentcast-authentication/)
+- [RentCast Domain Security](https://apis.io/security/rentcast/rentcast-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Rentcast Plans Pricing](https://apis.io/plans/rentcast/rentcast-plans-pricing/)
+- [RentCast Plans Pricing](https://apis.io/plans/rentcast/rentcast-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Rentcast Rate Limits](https://apis.io/rate-limits/rentcast/rentcast-rate-limits/)
+- [RentCast Rate Limits](https://apis.io/rate-limits/rentcast/rentcast-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Rentcast Finops](https://apis.io/finops/rentcast/rentcast-finops/)
+- [RentCast Finops](https://apis.io/finops/rentcast/rentcast-finops/)
 
 ## Where to find this API
 
@@ -169,13 +169,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.rentcast.io)
 - [Documentation](https://www.rentcast.io/api)
+- [Getting started](https://developers.rentcast.io/reference/getting-started-guide)
+- [API reference](https://developers.rentcast.io/changelog)
+- [Pricing](https://www.rentcast.io/pricing)
 - [Support](https://help.rentcast.io)
 - [Blog](https://www.rentcast.io/blog)
+- [Terms of service](https://www.rentcast.io/terms)
+- [Privacy policy](https://www.rentcast.io/privacy)
 - [GitHub](https://github.com/RentCast)
 
 ## API Evangelist rating
 
-**Kin Score 36.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -186,7 +191,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 38.1 |
 | Access clarity | 7.9 |
 
-**Agent readiness 26.6** — agent-aware
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,6 +214,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
